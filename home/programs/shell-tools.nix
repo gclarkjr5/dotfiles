@@ -45,6 +45,7 @@
     hadolint
     yq-go
     git-lfs
+    rclone
   ];
 
 }
