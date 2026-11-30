@@ -19,17 +19,17 @@ let
 
   pkg-from-git = rustPlatform.buildRustPackage rec {
     pname = "yazi";
-    version = "v26.9.1";
+    version = "c2dc928a5d2bd3ccdb9acac3f48f6c6297cefaf2";
 
     src = pkgs.fetchFromGitHub {
       owner = "sxyazi";
       repo = "yazi";
 
-      rev = "v26.9.1"; # You can replace this with a specific commit for stability
+      rev = "c2dc928a5d2bd3ccdb9acac3f48f6c6297cefaf2"; # You can replace this with a specific commit for stability
       fetchSubmodules = true;
       # ↓ Use `nix build` to get the right sha256 and replace this dummy
       # 0000000000000000000000000000000000000000000000000000
-      sha256 = "/8j4bEbT8DR/xlWtt62FXVyeHyWtBlvV8Rq0VbtY6ms=";
+      sha256 = "MH2XZZ+qG4Z33HObJWEi3m5JnudLOsSW+Q8FUCCMb0I=";
 
     };
 
