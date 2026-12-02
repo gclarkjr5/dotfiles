@@ -53,5 +53,6 @@
       {
         ".custom_nu/.gcloud_encryption.nu".source =
           "${config.programs.nushellProfile.configDir}/.gcloud_encryption.nu";
+        ".custom_nu/.azure_sas.nu".source = "${config.programs.nushellProfile.configDir}/.azure_sas.nu";
       };
 }
