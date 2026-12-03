@@ -19,7 +19,6 @@
     uv
     terraform
     tflint
-    go-task
     vscode-extensions.llvm-org.lldb-vscode
     awscli2
     azure-cli
@@ -29,7 +28,6 @@
     docker-compose
     ruff
     ty
-    # pre-commit
     prek
     nixfmt-rfc-style
     buf

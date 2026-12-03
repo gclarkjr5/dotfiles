@@ -47,6 +47,7 @@ in
     ./programs/worktrunk.nix
     ./programs/just.nix
     ./programs/meetily.nix
+    ./programs/taskfile.nix
   ];
 
   config = {
