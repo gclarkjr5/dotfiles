@@ -39,7 +39,6 @@
     curl
     ngrok
     git-cliff
-    claude-code
     hadolint
     yq-go
     git-lfs
